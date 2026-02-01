@@ -62,7 +62,7 @@ export function HeroSection() {
             className="text-5xl md:text-6xl lg:text-7xl mb-4 text-foreground"
             style={{ fontFamily: 'var(--font-serif)' }}
           >
-            Dr. Sarah Anderson
+            Dr. Michal Mdoe
           </motion.h1>
 
           {/* Title */}

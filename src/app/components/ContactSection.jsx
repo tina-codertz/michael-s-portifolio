@@ -21,8 +21,8 @@ export function ContactSection() {
     {
       icon: Mail,
       label: "Email",
-      value: "s.anderson@stanford.edu",
-      link: "mailto:s.anderson@stanford.edu"
+      value: "s.michaelmdoe@gmail.edu",
+      link: "mailto:s.michaelmdoe@gmail.edu"
     },
     {
       icon: Phone,

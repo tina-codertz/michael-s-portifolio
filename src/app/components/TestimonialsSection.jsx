@@ -13,42 +13,42 @@ export function TestimonialsSection() {
       name: "Emily Thompson",
       role: "MBA Graduate",
       institution: "Stanford University",
-      text: "Dr. Anderson transformed my approach to business communication. Her insights on cross-cultural communication have been invaluable in my international consulting career. She doesn't just teach theory—she equips you with practical skills that make a real difference.",
+      text: "Dr. Mdoe transformed my approach to business communication. Her insights on cross-cultural communication have been invaluable in my international consulting career. She doesn't just teach theory—she equips you with practical skills that make a real difference.",
       rating: 5
     },
     {
       name: "Dr. Michael Chen",
       role: "Assistant Professor",
       institution: "University of Cambridge",
-      text: "Working with Dr. Anderson as a postdoctoral researcher was transformative. Her mentorship in academic writing and publishing helped me secure my current position. She has an exceptional ability to provide constructive feedback that elevates your work.",
+      text: "Working with Dr. Mdoe as a postdoctoral researcher was transformative. Her mentorship in academic writing and publishing helped me secure my current position. She has an exceptional ability to provide constructive feedback that elevates your work.",
       rating: 5
     },
     {
       name: "Sarah Williams",
       role: "PhD Candidate",
       institution: "Stanford University",
-      text: "Dr. Anderson's course on academic discourse completely changed how I approach my research writing. Her teaching style is engaging, supportive, and incredibly effective. I can confidently say she's the best professor I've had in my academic journey.",
+      text: "Dr. Mdoe's course on academic discourse completely changed how I approach my research writing. Her teaching style is engaging, supportive, and incredibly effective. I can confidently say she's the best professor I've had in my academic journey.",
       rating: 5
     },
     {
       name: "James Rodriguez",
       role: "Corporate Executive",
       institution: "Workshop Participant",
-      text: "The Executive Communication Workshop led by Dr. Anderson was a game-changer for my leadership communication. She has a unique talent for making complex communication concepts accessible and immediately applicable in professional settings.",
+      text: "The Executive Communication Workshop led by Dr. Mdoe was a game-changer for my leadership communication. She has a unique talent for making complex communication concepts accessible and immediately applicable in professional settings.",
       rating: 5
     },
     {
       name: "Dr. Priya Sharma",
       role: "Colleague & Researcher",
       institution: "National University of Singapore",
-      text: "Dr. Anderson is not only an outstanding educator but also a brilliant researcher. Her work on cross-cultural communication has significantly influenced our field. It's been an honor to collaborate with her on multiple research projects.",
+      text: "Dr. Mdoe is not only an outstanding educator but also a brilliant researcher. Her work on cross-cultural communication has significantly influenced our field. It's been an honor to collaborate with her on multiple research projects.",
       rating: 5
     },
     {
       name: "Alex Kim",
       role: "International Student",
       institution: "Stanford University",
-      text: "As an ESL student, I was anxious about public speaking. Dr. Anderson's patient guidance and innovative teaching methods helped me overcome my fears. Now I confidently present at conferences. She truly cares about each student's success.",
+      text: "As an ESL student, I was anxious about public speaking. Dr. Mdoe's patient guidance and innovative teaching methods helped me overcome my fears. Now I confidently present at conferences. She truly cares about each student's success.",
       rating: 5
     }
   ];

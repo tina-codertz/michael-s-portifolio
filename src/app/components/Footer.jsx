@@ -23,7 +23,7 @@ export function Footer() {
     {
       icon: Mail,
       label: "Email",
-      url: "mailto:s.anderson@stanford.edu"
+      url: "mailto:s.michaelmdoe@gmail.edu"
     }
   ];
 
@@ -50,7 +50,7 @@ export function Footer() {
               {/* About */}
               <div>
                 <h3 className="text-xl mb-4" style={{ fontFamily: 'var(--font-serif)' }}>
-                  Dr. Sarah Anderson
+                  Dr. Michael Mdoe
                 </h3>
                 <p className="text-white/80 leading-relaxed text-sm">
                   Professor of Communication Skills & English Language at Stanford University. 
@@ -99,14 +99,14 @@ export function Footer() {
                   ))}
                 </div>
                 <p className="text-white/60 text-xs mt-4">
-                  s.anderson@stanford.edu
+                  s.michaelmdoe@gmail.edu
                 </p>
               </div>
             </div>
 
             {/* Bottom bar */}
             <div className="border-t border-white/20 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-white/60">
-              <p>© {currentYear} Dr. Sarah Anderson. All rights reserved.</p>
+              <p>© {currentYear} Dr. Michael Mdoe. All rights reserved.</p>
               <div className="flex gap-6">
                 <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
                 <a href="#" className="hover:text-white transition-colors">Terms of Use</a>

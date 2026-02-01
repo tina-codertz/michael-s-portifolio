@@ -12,7 +12,7 @@ export function PublicationsSection() {
     {
       type: 'book',
       title: "The Art of Academic Discourse: A Comprehensive Guide to Scholarly Communication",
-      authors: "Anderson, S.",
+      authors: "Michael, Mdoe.",
       year: "2023",
       publisher: "Oxford University Press",
       description: "A complete guide for graduate students and early-career researchers on effective academic communication."
@@ -20,7 +20,7 @@ export function PublicationsSection() {
     {
       type: 'book',
       title: "Cross-Cultural Communication in Global Business",
-      authors: "Anderson, S., & Chen, L.",
+      authors: "Michael, Mdoe, & Chen, L.",
       year: "2021",
       publisher: "Cambridge University Press",
       description: "Exploring communication strategies for multinational corporations and international teams."
@@ -28,7 +28,7 @@ export function PublicationsSection() {
     {
       type: 'journal',
       title: "Digital Communication Pedagogy: Adapting Traditional Rhetoric for the Modern Classroom",
-      authors: "Anderson, S.",
+      authors: "Michael, Mdoe.",
       journal: "Journal of Communication Education",
       year: "2024",
       volume: "Vol. 48, No. 2",
@@ -37,7 +37,7 @@ export function PublicationsSection() {
     {
       type: 'journal',
       title: "The Impact of Cultural Intelligence on Business Communication Effectiveness",
-      authors: "Anderson, S., Martinez, R., & Kim, J.",
+      authors: "Michael, M., Martinez, R., & Kim, J.",
       journal: "International Journal of Business Communication",
       year: "2023",
       volume: "Vol. 60, No. 4",
@@ -46,7 +46,7 @@ export function PublicationsSection() {
     {
       type: 'journal',
       title: "Public Speaking Anxiety in Second Language Learners: Strategies for Success",
-      authors: "Anderson, S.",
+      authors: "Michael, S.",
       journal: "Applied Linguistics Review",
       year: "2022",
       volume: "Vol. 13, No. 3",
@@ -55,7 +55,7 @@ export function PublicationsSection() {
     {
       type: 'conference',
       title: "AI-Assisted Language Learning: Opportunities and Challenges",
-      authors: "Anderson, S., & Thompson, P.",
+      authors: "Michael, S., & Thompson, P.",
       conference: "International Conference on Language Teaching and Technology",
       year: "2024",
       location: "Singapore"
@@ -63,7 +63,7 @@ export function PublicationsSection() {
     {
       type: 'conference',
       title: "Emotional Intelligence and Effective Communication in Leadership",
-      authors: "Anderson, S.",
+      authors: "Michael, S.",
       conference: "Global Leadership Communication Summit",
       year: "2023",
       location: "London, UK"
@@ -71,7 +71,7 @@ export function PublicationsSection() {
     {
       type: 'conference',
       title: "Reimagining Writing Pedagogy for the Digital Age",
-      authors: "Anderson, S., & Wilson, A.",
+      authors: "Michael, S., & Wilson, A.",
       conference: "Conference on College Composition and Communication",
       year: "2022",
       location: "Chicago, USA"

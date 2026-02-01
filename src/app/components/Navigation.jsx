@@ -51,13 +51,13 @@ export function Navigation() {
               className="flex items-center gap-3 cursor-pointer"
             >
               <div className="w-10 h-10 bg-gradient-to-br from-primary to-accent rounded-lg flex items-center justify-center text-white font-bold">
-                SA
+                MM
               </div>
               <span 
                 className="text-xl text-foreground hidden sm:block"
                 style={{ fontFamily: 'var(--font-serif)' }}
               >
-                Dr. Sarah Anderson
+                Dr. MichaeL Mdoe
               </span>
             </motion.button>
 
